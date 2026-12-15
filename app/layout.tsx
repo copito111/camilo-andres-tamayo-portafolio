@@ -2,23 +2,36 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "https://camilo-tamayo.vercel.app"),
-  title: "Camilo Andrés Tamayo — Portafolio | Tecnólogo ADSO",
+  metadataBase: new URL(
+    process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}`
+      : "https://camilo-andres-tamayo-portafolio.vercel.app"
+  ),
+  title: "Camilo Andrés Tamayo Durán — Portafolio | Desarrollador Full-Stack",
   description:
-    "Portafolio profesional de Camilo Andrés Tamayo: Tecnólogo en Análisis y Desarrollo de Software (ADSO · SENA). Desarrollo web full-stack, modelado de bases de datos relacionales, arquitectura y soluciones de software.",
+    "Portafolio profesional de Camilo Andrés Tamayo Durán: Tecnólogo en Análisis y Desarrollo de Software (ADSO · SENA). Desarrollo Full-Stack (Java Spring Boot, Node.js, Python Django, PHP Laravel, React, Next.js), PostgreSQL, MySQL, Docker Compose e IA aplicada.",
   openGraph: {
-    title: "Camilo Andrés Tamayo — Tecnólogo en Desarrollo de Software (ADSO)",
-    description: "Portafolio profesional de proyectos de desarrollo de software, bases de datos y arquitectura web.",
+    title: "Camilo Andrés Tamayo Durán — Desarrollador de Software Full-Stack",
+    description:
+      "Proyectos de software full-stack, arquitectura backend en capas, bases de datos PostgreSQL/MySQL, contenedores Docker y automatización con IA.",
     url: "/",
-    siteName: "Camilo Andrés Tamayo",
+    siteName: "Camilo Andrés Tamayo Durán",
     locale: "es_CO",
     type: "website",
-    images: [{ url: "/camilo-tamayo.jpg", width: 1024, height: 1024, alt: "Camilo Andrés Tamayo" }],
+    images: [
+      {
+        url: "/camilo-tamayo.jpg",
+        width: 1024,
+        height: 1024,
+        alt: "Camilo Andrés Tamayo Durán",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Camilo Andrés Tamayo — Portafolio Profesional",
-    description: "Tecnólogo en Análisis y Desarrollo de Software (ADSO · SENA). Proyectos y soluciones técnicas.",
+    title: "Camilo Andrés Tamayo Durán — Portafolio Profesional",
+    description:
+      "Desarrollador Full-Stack & Tecnólogo ADSO (SENA). Spring Boot, Node.js, Django, Laravel, React, PostgreSQL y Docker.",
     images: ["/camilo-tamayo.jpg"],
   },
   icons: {
